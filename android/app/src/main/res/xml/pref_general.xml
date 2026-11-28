@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:title="@string/pref_security">
+        <SwitchPreference
+            android:defaultValue="false"
+            android:key="LOCK"
+            android:summary="@string/pref_app_lock_summary"
+            android:title="@string/pref_app_lock" />
+        <Preference
+            android:key="changepassword"
+            android:title="@string/pref_change_lock_password"
+            android:summary="@string/pref_change_lock_password_summary"/>
+    </PreferenceCategory>
+    <PreferenceCategory android:title="@string/pref_advanced">
+
+
+        <Preference
+            android:key="DIRECTORY"
+            android:summary="@string/pref_directory_summary"
+            android:title="@string/pref_choose_directory" />
+
+    <ListPreference
+        android:defaultValue="1"
+        android:entries="@array/pref_example_list_titles"
+        android:entryValues="@array/pref_example_list_values"
+        android:key="RECORDER"
+        android:negativeButtonText="@null"
+        android:positiveButtonText="@null"
+        android:title="@string/pref_select_recording_source" />
+
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/pref_saving_recording_options"
+            android:entryValues="@array/pref_save_recording_list_values"
+            android:key="@string/shared_pref_saving_pref_key"
+            android:negativeButtonText="@null"
+            android:positiveButtonText="@null"
+            android:title="@string/settings_option_save_recording" />
+        <ListPreference
+            android:defaultValue="0"
+            android:entries="@array/pref_recording_quality_options"
+            android:entryValues="@array/pref_recording_quality_list_values"
+            android:key="@string/shared_pref_recording_quality_pref_key"
+            android:negativeButtonText="@null"
+            android:positiveButtonText="@null"
+            android:title="@string/settings_option_recording_quality" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:key="NOTIFY"
+            android:title="@string/pref_enable_notification" />
+        <SwitchPreference
+            android:defaultValue="true"
+            android:enabled="false"
+            android:key="UNLIMITED"
+            android:summary="@string/pref_unlimited_recordings_summary"
+            android:title="@string/pref_unlimited_recordings"
+            android:visibility="gone" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

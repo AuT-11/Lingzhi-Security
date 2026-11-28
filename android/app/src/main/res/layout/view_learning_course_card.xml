@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/LearningCourseCard">
+
+    <ImageView
+        android:id="@+id/learning_course_cover"
+        style="@style/LearningCourseCover" />
+
+    <LinearLayout style="@style/LearningCourseCopy">
+
+        <TextView
+            android:id="@+id/learning_course_tag"
+            style="@style/LearningCourseTag" />
+
+        <TextView
+            android:id="@+id/learning_course_title"
+            style="@style/LearningCourseTitle" />
+
+        <TextView
+            android:id="@+id/learning_course_description"
+            style="@style/LearningCourseDescription" />
+
+        <TextView
+            android:id="@+id/learning_course_meta"
+            style="@style/LearningCourseMeta" />
+    </LinearLayout>
+</LinearLayout>

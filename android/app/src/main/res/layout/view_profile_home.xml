@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/section_profile"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_youth_page"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="16dp"
+        android:paddingTop="24dp"
+        android:paddingRight="16dp"
+        android:paddingBottom="112dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="112dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="8dp"
+            android:paddingRight="8dp">
+
+            <FrameLayout
+                android:id="@+id/profile_avatar_frame"
+                android:layout_width="88dp"
+                android:layout_height="88dp"
+                android:background="@drawable/bg_profile_avatar"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/profile_avatar_image"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@string/profile_avatar_description"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/youth_profile_avatar" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="18dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/profile_user_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/profile_user_name"
+                    android:textColor="@color/text_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/profile_safety_level"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/profile_safety_level"
+                    android:textColor="@color/success_text"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_mode_management"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_profile_mode_entry"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="16dp"
+            android:paddingRight="14dp">
+
+            <ImageView
+                android:id="@+id/profile_mode_icon"
+                android:layout_width="26dp"
+                android:layout_height="26dp"
+                android:contentDescription="@string/profile_mode_management"
+                android:src="@drawable/ic_profile_modes" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/profile_mode_title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/profile_mode_management"
+                    android:textColor="@color/colorPrimaryDark"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/profile_mode_description"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/profile_mode_description"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="10sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/profile_current_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/profile_mode_youth"
+                android:textColor="@color/colorPrimaryDark"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/profile_mode_chevron"
+                android:layout_width="18dp"
+                android:layout_height="18dp"
+                android:layout_marginLeft="6dp"
+                android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_account_security"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_profile_lock" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_account_security" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_family_guard"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_profile_guard" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_family_guard" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_notifications"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_notifications_black_24dp" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_notifications" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_feedback"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_profile_feedback" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_feedback" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_about"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_info_black_24dp" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_about" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_settings"
+            style="@style/ProfileMenuRow">
+            <ImageView style="@style/ProfileMenuIcon" android:src="@drawable/ic_settings_black_24dp" />
+            <TextView style="@style/ProfileMenuTitle" android:text="@string/profile_settings" />
+            <ImageView style="@style/ProfileMenuChevron" android:src="@drawable/ic_profile_chevron" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

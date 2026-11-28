@@ -1,0 +1,6 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/YouthRiskItem">
+    <ImageView style="@style/YouthRiskIcon" android:src="@drawable/ic_call" android:tint="@color/danger" />
+    <TextView style="@style/YouthRiskTitle" android:text="@string/youth_risk_call" />
+    <TextView style="@style/YouthRiskValue" android:text="@string/youth_risk_call_value" android:textColor="@color/danger" />
+    <TextView style="@style/YouthRiskHint" android:text="@string/youth_risk_call_hint" />
+</LinearLayout>

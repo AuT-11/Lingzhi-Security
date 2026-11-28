@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="15dp"
+    android:insetTop="7.5dp"
+    android:insetRight="8dp"
+    android:insetBottom="10dp">
+    <bitmap
+        android:gravity="center"
+        android:src="@mipmap/ic_launcher_foreground" />
+</inset>

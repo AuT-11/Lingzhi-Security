@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/child_page_home"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_child_home_page"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:overScrollMode="never">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingLeft="20dp"
+        android:paddingTop="20dp"
+        android:paddingRight="20dp"
+        android:paddingBottom="112dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="74dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <FrameLayout
+                android:layout_width="62dp"
+                android:layout_height="62dp"
+                android:background="@drawable/bg_child_home_avatar">
+
+                <ImageView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/child_home_avatar_description"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/child_home_avatar" />
+            </FrameLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="14dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/child_home_greeting"
+                    android:textColor="@color/child_home_text_primary"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/child_home_subtitle"
+                    android:textColor="@color/child_home_text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/child_home_notification"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:background="@drawable/bg_child_home_icon_button"
+                android:clickable="true"
+                android:focusable="true">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/child_home_notification_description"
+                    android:src="@drawable/ic_notifications_black_24dp"
+                    android:tint="@color/child_home_text_primary" />
+            </FrameLayout>
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="258dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_child_home_hero">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="start"
+                android:layout_marginRight="148dp"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingLeft="20dp"
+                android:paddingTop="18dp"
+                android:paddingBottom="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_child_home_task_chip"
+                    android:paddingLeft="12dp"
+                    android:paddingTop="7dp"
+                    android:paddingRight="12dp"
+                    android:paddingBottom="7dp"
+                    android:text="@string/child_home_task_label"
+                    android:textColor="@color/child_home_green_dark"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:lineSpacingExtra="4dp"
+                    android:text="@string/child_home_task_question"
+                    android:textColor="@color/child_home_text_primary"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/child_home_task_button"
+                    android:layout_width="118dp"
+                    android:layout_height="42dp"
+                    android:layout_marginTop="16dp"
+                    android:background="@drawable/bg_child_home_primary_button"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center"
+                    android:text="@string/child_home_task_action"
+                    android:textColor="@android:color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="top|right"
+                android:layout_marginTop="18dp"
+                android:layout_marginRight="26dp"
+                android:text="✦"
+                android:textColor="@color/child_home_yellow"
+                android:textSize="18sp" />
+
+            <ImageView
+                android:layout_width="155dp"
+                android:layout_height="205dp"
+                android:layout_gravity="bottom|right"
+                android:layout_marginRight="4dp"
+                android:contentDescription="@string/child_home_mascot_description"
+                android:scaleType="centerInside"
+                android:src="@drawable/child_home_mascot" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="104dp"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_child_home_card"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp">
+
+            <ImageView
+                android:layout_width="76dp"
+                android:layout_height="76dp"
+                android:contentDescription="@string/child_home_star_description"
+                android:scaleType="centerInside"
+                android:src="@drawable/child_home_star" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/child_home_star_count"
+                    android:textColor="@color/child_home_green_dark"
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:text="@string/child_home_star_hint"
+                    android:textColor="@color/child_home_text_secondary"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="62dp"
+                android:layout_height="70dp"
+                android:contentDescription="@string/child_home_badge_description"
+                android:scaleType="centerInside"
+                android:src="@drawable/child_home_badge" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:text="@string/child_home_scenarios_title"
+            android:textColor="@color/child_home_text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="156dp"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <LinearLayout
+                android:id="@+id/child_home_scenario_message"
+                style="@style/ChildHomeScenarioCard"
+                android:layout_marginRight="6dp">
+
+                <FrameLayout style="@style/ChildHomeScenarioIconBox">
+                    <ImageView style="@style/ChildHomeScenarioIcon" android:src="@drawable/ic_child_home_message" />
+                </FrameLayout>
+                <TextView style="@style/ChildHomeScenarioTitle" android:text="@string/child_home_scenario_message" />
+                <TextView style="@style/ChildHomeScenarioSubtitle" android:text="@string/child_home_scenario_message_hint" />
+                <ImageView
+                    style="@style/ChildHomeScenarioArrow"
+                    android:contentDescription="@string/child_home_scenario_arrow_description"
+                    android:src="@drawable/ic_child_home_arrow" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/child_home_scenario_call"
+                style="@style/ChildHomeScenarioCard"
+                android:layout_marginLeft="3dp"
+                android:layout_marginRight="3dp">
+
+                <FrameLayout style="@style/ChildHomeScenarioIconBoxBlue">
+                    <ImageView style="@style/ChildHomeScenarioIcon" android:src="@drawable/ic_child_home_call" />
+                </FrameLayout>
+                <TextView style="@style/ChildHomeScenarioTitle" android:text="@string/child_home_scenario_call" />
+                <TextView style="@style/ChildHomeScenarioSubtitle" android:text="@string/child_home_scenario_call_hint" />
+                <ImageView
+                    style="@style/ChildHomeScenarioArrow"
+                    android:contentDescription="@string/child_home_scenario_arrow_description"
+                    android:src="@drawable/ic_child_home_arrow" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/child_home_scenario_code"
+                style="@style/ChildHomeScenarioCard"
+                android:layout_marginLeft="6dp">
+
+                <FrameLayout style="@style/ChildHomeScenarioIconBoxYellow">
+                    <ImageView style="@style/ChildHomeScenarioIcon" android:src="@drawable/ic_child_home_lock" />
+                </FrameLayout>
+                <TextView style="@style/ChildHomeScenarioTitle" android:text="@string/child_home_scenario_code" />
+                <TextView style="@style/ChildHomeScenarioSubtitle" android:text="@string/child_home_scenario_code_hint" />
+                <ImageView
+                    style="@style/ChildHomeScenarioArrow"
+                    android:contentDescription="@string/child_home_scenario_arrow_description"
+                    android:src="@drawable/ic_child_home_arrow" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="116dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_child_home_tip"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="10dp"
+            android:paddingRight="14dp">
+
+            <ImageView
+                android:layout_width="94dp"
+                android:layout_height="96dp"
+                android:contentDescription="@string/child_home_panda_description"
+                android:scaleType="centerInside"
+                android:src="@drawable/child_home_panda" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="8dp"
+                android:layout_weight="1"
+                android:lineSpacingExtra="4dp"
+                android:text="@string/child_home_tip"
+                android:textColor="@color/child_home_text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="34dp"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_child_home_heart"
+                android:gravity="center"
+                android:text="♥"
+                android:textColor="#FF6674"
+                android:textSize="17sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

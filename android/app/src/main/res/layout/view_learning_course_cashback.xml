@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/LearningCourseCard">
+    <ImageView style="@style/LearningCourseCover" android:src="@drawable/learning_cashback_cover" />
+    <LinearLayout style="@style/LearningCourseCopy">
+        <TextView style="@style/LearningCourseTag" android:text="@string/learning_category_cashback" />
+        <TextView style="@style/LearningCourseTitle" android:text="@string/learning_cashback_title" />
+        <TextView style="@style/LearningCourseDescription" android:text="@string/learning_cashback_desc" />
+        <TextView style="@style/LearningCourseMeta" android:text="@string/learning_cashback_meta" />
+    </LinearLayout>
+</LinearLayout>

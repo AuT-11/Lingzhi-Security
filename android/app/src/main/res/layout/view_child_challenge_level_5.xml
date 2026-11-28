@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/child_challenge_level_5"
+    style="@style/ChildChallengeLevelRow">
+    <TextView style="@style/ChildChallengeNodeLocked" android:text="5" />
+    <LinearLayout style="@style/ChildChallengeLevelCardLocked">
+        <TextView style="@style/ChildChallengeLevelName" android:text="@string/child_challenge_level_5" />
+        <ImageView style="@style/ChildChallengeLevelImage" android:alpha="0.55" android:src="@drawable/child_challenge_gift" />
+        <TextView style="@style/ChildChallengeStatusLocked" android:text="@string/child_challenge_locked" />
+    </LinearLayout>
+</LinearLayout>

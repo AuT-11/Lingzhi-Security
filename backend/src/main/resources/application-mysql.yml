@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: "${SENTINEL_DB_URL}"
+    username: "${SENTINEL_DB_USER}"
+    password: "${SENTINEL_DB_PASSWORD}"
+
+app:
+  security:
+    token-secret: "${SENTINEL_TOKEN_SECRET}"

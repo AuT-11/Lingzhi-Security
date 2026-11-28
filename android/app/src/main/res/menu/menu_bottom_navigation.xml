@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_incoming"
+        android:icon="@drawable/ic_002_incoming_phone_call_symbol"
+        android:title="@string/incoming" />
+    <item
+        android:id="@+id/nav_outgoing"
+        android:icon="@drawable/ic_001_outgoing_call"
+        android:title="@string/outgoing" />
+    <item
+        android:id="@+id/nav_favourite"
+        android:icon="@drawable/ic_star_border_black_24dp"
+        android:title="@string/favourite" />
+</menu>

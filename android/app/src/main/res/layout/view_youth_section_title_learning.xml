@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" style="@style/YouthSectionTitleRow">
+    <TextView style="@style/YouthSectionTitle" android:text="@string/youth_learning_title" />
+    <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" />
+    <TextView android:id="@+id/youth_learning_more" style="@style/YouthSectionMore" android:text="@string/youth_learning_more" />
+</LinearLayout>

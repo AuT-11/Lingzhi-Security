@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/profile_mode_dialog_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="18dp"
+    android:layout_marginRight="18dp"
+    android:background="@drawable/bg_profile_mode_dialog"
+    android:orientation="vertical"
+    android:paddingLeft="20dp"
+    android:paddingTop="22dp"
+    android:paddingRight="20dp"
+    android:paddingBottom="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/profile_mode_dialog_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/profile_mode_dialog_title"
+                android:textColor="@color/text_primary"
+                android:textSize="21sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/profile_mode_dialog_description"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="@string/profile_mode_dialog_description"
+                android:textColor="@color/text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/profile_mode_close"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:background="@drawable/bg_icon_chip"
+            android:gravity="center"
+            android:text="×"
+            android:textColor="@color/text_secondary"
+            android:textSize="22sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/profile_mode_youth_option"
+        style="@style/ProfileModeOption"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/bg_profile_mode_active">
+        <ImageView android:id="@+id/profile_mode_youth_icon" style="@style/ProfileModeOptionIcon" android:src="@drawable/ic_profile_person" />
+        <LinearLayout style="@style/ProfileModeOptionCopy">
+            <TextView style="@style/ProfileModeOptionTitle" android:text="@string/profile_mode_youth" />
+            <TextView style="@style/ProfileModeOptionDescription" android:text="@string/profile_mode_youth_description" />
+        </LinearLayout>
+        <TextView android:id="@+id/profile_mode_youth_badge" style="@style/ProfileModeActiveBadge" android:text="@string/profile_mode_current" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/profile_mode_child_option"
+        style="@style/ProfileModeOption"
+        android:background="@drawable/bg_profile_mode_reserved">
+        <ImageView android:id="@+id/profile_mode_child_icon" style="@style/ProfileModeOptionIcon" android:src="@drawable/ic_profile_child" />
+        <LinearLayout style="@style/ProfileModeOptionCopy">
+            <TextView style="@style/ProfileModeOptionTitle" android:text="@string/profile_mode_child_short" />
+            <TextView style="@style/ProfileModeOptionDescription" android:text="@string/profile_mode_child_description" />
+        </LinearLayout>
+        <TextView android:id="@+id/profile_mode_child_badge" style="@style/ProfileModeReservedBadge" android:text="@string/profile_mode_switch" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/profile_mode_elder_option"
+        style="@style/ProfileModeOption"
+        android:background="@drawable/bg_profile_mode_reserved">
+        <ImageView android:id="@+id/profile_mode_elder_icon" style="@style/ProfileModeOptionIcon" android:src="@drawable/ic_profile_elder" />
+        <LinearLayout style="@style/ProfileModeOptionCopy">
+            <TextView style="@style/ProfileModeOptionTitle" android:text="@string/profile_mode_elder_short" />
+            <TextView style="@style/ProfileModeOptionDescription" android:text="@string/profile_mode_elder_description" />
+        </LinearLayout>
+        <TextView android:id="@+id/profile_mode_elder_badge" style="@style/ProfileModeReservedBadge" android:text="@string/profile_mode_switch" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="@string/profile_mode_global_note"
+        android:textColor="@color/text_muted"
+        android:textSize="10sp" />
+</LinearLayout>

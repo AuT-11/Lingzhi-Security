@@ -1,0 +1,32 @@
+# Local configuration and signing material
+**/.env
+**/.env.*
+!**/.env.example
+**/local.properties
+**/application-local.yml
+**/google-services.json
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pem
+
+# Build outputs, dependencies and local data
+**/node_modules/
+**/dist/
+**/target/
+**/build/
+**/.gradle/
+**/.local/
+**/release/
+**/*.apk
+**/*.aab
+**/*.log
+**/*.mv.db
+**/*.trace.db
+
+# Editors and operating systems
+**/.idea/
+**/.vscode/
+**/*.iml
+**/.DS_Store
+**/Thumbs.db
